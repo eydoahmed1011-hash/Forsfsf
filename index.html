@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لـ صفصف 🧸🤎</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body, html {
+            margin: 0; padding: 0;
+            background: linear-gradient(135deg, #3E2723, #4E342E);
+            color: #F5F5F5;
+            font-family: 'Tajawal', sans-serif;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        .section {
+            min-height: 100vh;
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            padding: 20px;
+            box-sizing: border-box;
+            position: relative;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 25px;
+            padding: 40px 30px;
+            max-width: 90%;
+            width: 500px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+            /* Removed the opacity: 0 here so it always shows */
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 { color: #D7CCC8; font-size: 2em; margin-bottom: 20px; }
+        p { font-size: 1.2em; line-height: 1.8; color: #EFEBE9; margin-bottom: 20px; }
+        
+        .floating-bear {
+            font-size: 70px;
+            animation: float 3s ease-in-out infinite;
+            margin-bottom: 10px;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .hidden-box {
+            margin-top: 20px;
+            padding: 25px;
+            background: rgba(62, 39, 35, 0.7);
+            border-radius: 15px;
+            cursor: pointer;
+            transition: 0.4s;
+            border: 1px solid #D7CCC8;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+        }
+
+        .hidden-box:hover {
+            background: rgba(62, 39, 35, 0.9);
+            transform: scale(1.03);
+        }
+
+        #counter-text {
+            font-size: 1.6em; font-weight: bold; color: #FFCCBC; display: none; line-height: 1.6;
+        }
+
+        .arrow-down {
+            font-size: 30px; margin-top: 30px; animation: bounce 2s infinite; color: #D7CCC8; opacity: 0.7;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-15px);}
+            60% {transform: translateY(-7px);}
+        }
+    </style>
+</head>
+<body>
+
+    <div class="section">
+        <div class="glass-card">
+            <div class="floating-bear">🧸</div>
+            <h1>إلى أجمل صدفة في حياتي.. صفصف 🤎</h1>
+            <p>عملتلك المكان ده مخصوص عشان تقريه وانتي هادية، وعشان تعرفي غلاوتك ومكانتك جوه قلبي.</p>
+            <div class="arrow-down">⬇️ انزلي لتحت ⬇️</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="glass-card">
+            <h1>أنا آسف من كل قلبي</h1>
+            <p>حبيبتي وروح قلبي وحب حياتي، أنا آسف إني جرحتك، وآسف إني زعلتك، وآسف على كل مرة خليتك فيها تضايقي بسببي.</p>
+            <p>عارف إن كلمة "آسف" لوحدها مش كفاية، بس أنا بجد بحس إني إنسان مش حلو من جوايا لما بشوفك زعلانة مني. أنا مش بقول الكلمة دي عشان نعدي الموقف وخلاص، أنا بقولها لأن وجعك بيوجعني أضعاف، ولأني دايماً ببقى عاوزك راضية ومبسوطة مني.</p>
+            <div class="arrow-down">⬇️ كملي ⬇️</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="glass-card">
+            <h1>انتي كل دنيتي</h1>
+            <p>انتي مش بس حبيبتي، انتي أحلى وأجمل حاجة حصلتلي في عمري كله. وجودك مالي عليا دنيتي، وضحكتك بتنسيني أي هم.</p>
+            <p>أنا بحبك وبعشقك، وحرفياً بقيت مقدرش أعيش من غيرك ولا يوم. انتي النور اللي في حياتي، ومكانك جوه قلبي مفيش أي حاجة في الدنيا تقدر تهزه أو تغيره.</p>
+            <div class="arrow-down">⬇️ مفاجأة صغيرة ⬇️</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="glass-card">
+            <h1>حاجة أخيرة 🧸</h1>
+            <p>اضغطي على المربع اللي تحت ده عشان تشوفي سر صغير بينا 🤎</p>
+            <div class="hidden-box" id="clickBox">
+                <p id="box-instruction" style="margin: 0; font-size: 1.3em;">👉 اضغطي هنا 👈</p>
+                <div id="counter-text"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const clickBox = document.getElementById('clickBox');
+        const instruction = document.getElementById('box-instruction');
+        const counterText = document.getElementById('counter-text');
+
+        clickBox.addEventListener('click', () => {
+            if (counterText.style.display !== 'block') {
+                instruction.style.display = 'none';
+                counterText.style.display = 'block';
+
+                const startDate = new Date('2026-03-31');
+                const now = new Date();
+                
+                const diffTime = Math.abs(now - startDate);
+                const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+
+                counterText.innerHTML = `
+                    بقالنا <b>${diffDays}</b> يوم مع بعض 🤎<br><br>
+                    ودول أحسن أيام عشتها في حياتي، ويارب تفضلي منورة دنيتي وتكوني معايا لآخر الدنيا. بحبك يا صفصف!
+                `;
+            }
+        });
+    </script>
+</body>
+</html>
+
